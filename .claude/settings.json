@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "frontend-design@anthropic-plugin-directory": true,
+    "small-business@anthropic-plugin-directory": false,
+    "superpowers@anthropic-plugin-directory": true,
+    "design@anthropic-plugin-directory": true,
+    "playwright@anthropic-plugin-directory": true
+  }
+}
